@@ -12,4 +12,3 @@ Conclusions are made by applying **descriptive statistics** to the Statistics Ca
 
 ## Project links
 * [Project paper](Yasmine%20Al-Mahood_GGR377_Census%20Analysis.pdf)
-* [Guidelines](GGR377_Census%20Analysis%20Guidelines.pdf)
