@@ -1,4 +1,4 @@
-# GGR377 Census Analysis Project: Toronto Neighbourhood Profile
+# Oakwood Village, Toronto Neighbourhood Profile
 Census analysis project for University of Toronto course GGR377: Introduction to Urban Data Analytics. Completed October 2025.
 
 Data analysis performed using Microsoft Excel.
